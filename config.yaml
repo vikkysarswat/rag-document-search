@@ -1,0 +1,42 @@
+# Configuration file for RAG Document Search Application
+
+# Default LLM Settings
+llm:
+  default_model: "llama2"
+  temperature: 0.7
+  max_tokens: 2048
+  
+# Embedding Settings
+embeddings:
+  default_model: "llama2"
+  
+# Vector Store Settings
+vectorstore:
+  persist_directory: "./chroma_db"
+  collection_name: "documents"
+  
+# Text Splitting Settings
+text_splitter:
+  chunk_size: 1000
+  chunk_overlap: 200
+  
+# Retrieval Settings
+retrieval:
+  search_type: "similarity"
+  k: 4  # Number of documents to retrieve
+  
+# Ollama Settings
+ollama:
+  base_url: "http://localhost:11434"
+  timeout: 120
+  
+# Supported File Types
+supported_formats:
+  - pdf
+  - txt
+  
+# UI Settings
+ui:
+  page_title: "RAG Document Search"
+  page_icon: "📚"
+  layout: "wide"
